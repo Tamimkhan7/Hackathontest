@@ -1,0 +1,463 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BulkyWebTamim\\FinalHackPro\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\_statusmessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\_statusmessage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\error.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\resetpasswordconfirmation.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\resetpasswordconfirmation.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\resetpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\resetpasswordconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\resetpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\resetpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\lockout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\lockout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\lockout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\lockout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\forgotpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\forgotpassword.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\confirmemailchange.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\confirmemailchange.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\confirmemailchange.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\confirmemailchange.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B92EE4D8-2F4A-4549-83CD-234EFD8C5B04}|Service\\Service.csproj|d:\\bulkywebtamim\\finalhackpro\\service\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B92EE4D8-2F4A-4549-83CD-234EFD8C5B04}|Service\\Service.csproj|solutionrelative:service\\emailsender.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\areas\\identity\\pages\\account\\manage\\_managenav.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\finalhackpro.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\finalhackpro.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|d:\\bulkywebtamim\\finalhackpro\\finalhackpro\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{096C6828-34B5-4129-8DCF-546E55508DE7}|FinalHackPro\\FinalHackPro.csproj|solutionrelative:finalhackpro\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:17:24.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:17:21.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:17:08.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Error.cshtml.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Error.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:17:00.124Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Error.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Error.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:16:58.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ResetPasswordConfirmation.cshtml.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPasswordConfirmation.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPasswordConfirmation.cshtml.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPasswordConfirmation.cshtml.cs",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPasswordConfirmation.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:16:53.234Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:01:17.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ResetPasswordConfirmation.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPasswordConfirmation.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPasswordConfirmation.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPasswordConfirmation.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPasswordConfirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:16:50.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_StatusMessage.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\_StatusMessage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:03:05.559Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Login.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:16:34.983Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Login.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:16:32.92Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAcwBEAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:02:20.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAcwBgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:02:37.527Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAMwB4AAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:09:46.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ResetPassword.cshtml.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ResetPassword.cshtml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwB8AAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:09:57.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Lockout.cshtml.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml.cs",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:16:29.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Lockout.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Lockout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:16:26.405Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ConfirmEmailChange.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ConfirmEmailChange.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ConfirmEmailChange.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ConfirmEmailChange.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ConfirmEmailChange.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:10:07.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EmailSender.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\Service\\EmailSender.cs",
+              "RelativeDocumentMoniker": "Service\\EmailSender.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\Service\\EmailSender.cs",
+              "RelativeToolTip": "Service\\EmailSender.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABIAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T18:45:10.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ConfirmEmailChange.cshtml.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ConfirmEmailChange.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ConfirmEmailChange.cshtml.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ConfirmEmailChange.cshtml.cs",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ConfirmEmailChange.cshtml.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAcwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:10:15.211Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:09:29.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ForgotPassword.cshtml.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\ForgotPassword.cshtml.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwEMAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T19:09:35.999Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ManageNav.cshtml",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeDocumentMoniker": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "RelativeToolTip": "FinalHackPro\\Areas\\Identity\\Pages\\Account\\Manage\\_ManageNav.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-18T19:08:36.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "FinalHackPro.csproj",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\FinalHackPro.csproj",
+              "RelativeDocumentMoniker": "FinalHackPro\\FinalHackPro.csproj",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\FinalHackPro.csproj",
+              "RelativeToolTip": "FinalHackPro\\FinalHackPro.csproj",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-18T18:51:39.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Program.cs",
+              "RelativeDocumentMoniker": "FinalHackPro\\Program.cs",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\Program.cs",
+              "RelativeToolTip": "FinalHackPro\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwBAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-18T18:48:17.482Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\appsettings.json",
+              "RelativeDocumentMoniker": "FinalHackPro\\appsettings.json",
+              "ToolTip": "D:\\BulkyWebTamim\\FinalHackPro\\FinalHackPro\\appsettings.json",
+              "RelativeToolTip": "FinalHackPro\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-18T18:31:42.081Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

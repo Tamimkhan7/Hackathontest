@@ -1,0 +1,11 @@
+D:\BulkyWebTamim\FinalHackPro\Utility\bin\Debug\net9.0\Utility.deps.json
+D:\BulkyWebTamim\FinalHackPro\Utility\bin\Debug\net9.0\Utility.dll
+D:\BulkyWebTamim\FinalHackPro\Utility\bin\Debug\net9.0\Utility.pdb
+D:\BulkyWebTamim\FinalHackPro\Utility\obj\Debug\net9.0\Utility.GeneratedMSBuildEditorConfig.editorconfig
+D:\BulkyWebTamim\FinalHackPro\Utility\obj\Debug\net9.0\Utility.AssemblyInfoInputs.cache
+D:\BulkyWebTamim\FinalHackPro\Utility\obj\Debug\net9.0\Utility.AssemblyInfo.cs
+D:\BulkyWebTamim\FinalHackPro\Utility\obj\Debug\net9.0\Utility.csproj.CoreCompileInputs.cache
+D:\BulkyWebTamim\FinalHackPro\Utility\obj\Debug\net9.0\Utility.dll
+D:\BulkyWebTamim\FinalHackPro\Utility\obj\Debug\net9.0\refint\Utility.dll
+D:\BulkyWebTamim\FinalHackPro\Utility\obj\Debug\net9.0\Utility.pdb
+D:\BulkyWebTamim\FinalHackPro\Utility\obj\Debug\net9.0\ref\Utility.dll

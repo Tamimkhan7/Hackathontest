@@ -1,0 +1,14 @@
+D:\BulkyWebTamim\FinalHackPro\Service\bin\Debug\net9.0\Service.deps.json
+D:\BulkyWebTamim\FinalHackPro\Service\bin\Debug\net9.0\Service.runtimeconfig.json
+D:\BulkyWebTamim\FinalHackPro\Service\bin\Debug\net9.0\Service.dll
+D:\BulkyWebTamim\FinalHackPro\Service\bin\Debug\net9.0\Service.pdb
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\Service.csproj.AssemblyReference.cache
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\Service.GeneratedMSBuildEditorConfig.editorconfig
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\Service.AssemblyInfoInputs.cache
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\Service.AssemblyInfo.cs
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\Service.csproj.CoreCompileInputs.cache
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\Service.dll
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\refint\Service.dll
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\Service.pdb
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\Service.genruntimeconfig.cache
+D:\BulkyWebTamim\FinalHackPro\Service\obj\Debug\net9.0\ref\Service.dll
